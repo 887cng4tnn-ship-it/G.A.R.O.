@@ -12,7 +12,7 @@ No dependencies, no environment variables, no paid service required. Vercel depl
 - `src/content.mjs`: Czech and English text, service definitions, approved contact address and Instagram.
 - `scripts/build.mjs`: layouts and static routes.
 - `public/styles.css`: visual system and responsive layout.
-- `public/images/`: original AI-generated illustrative hockey photography, not portraits of the founder or actual client photographs.
+- `public/images/`: original AI-generated illustrative hockey photography, not portraits of the founder or actual client photographs, plus the selected GARO wordmark (concept 02).
 - To add the approved founder photo, supply an authorized WebP at `public/images/founder.webp` and rebuild.
 
 ## Consultation requests
