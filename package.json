@@ -1,21 +1,8 @@
 {
   "name": "garo-goaltender-development",
+  "version": "2.0.0",
   "private": true,
-  "version": "1.0.0",
   "type": "module",
-  "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
-  },
-  "dependencies": {
-    "framer-motion": "^12.23.12",
-    "lucide-react": "^0.468.0",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
-  },
-  "devDependencies": {
-    "@vitejs/plugin-react": "^4.3.4",
-    "vite": "^6.0.7"
-  }
+  "scripts": { "build": "node scripts/build.mjs", "dev": "node scripts/build.mjs && node scripts/serve.mjs", "preview": "node scripts/serve.mjs", "test": "node --test scripts/test.mjs" },
+  "engines": { "node": ">=20" }
 }
