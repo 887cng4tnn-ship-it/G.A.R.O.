@@ -13,7 +13,7 @@ No dependencies, no environment variables, no paid service required. Vercel depl
 - `scripts/build.mjs`: layouts and static routes.
 - `public/styles.css`: visual system and responsive layout.
 - `public/images/`: original AI-generated illustrative hockey photography, not portraits of the founder or actual client photographs, plus the selected GARO wordmark (concept 02).
-- `public/images/founder.webp`: founder-supplied portrait, authorized for the GARO profile.
+- Founder photo temporarily omitted; a suitable photograph in goaltending equipment can be added later.
 
 ## Consultation requests
 The contact form constructs a draft in the visitor's email application; it never sends or stores a request itself. A copy-message alternative is provided. Consultation times are confirmed individually by the recipient. No payment or booking system is present.
